@@ -1,0 +1,25 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large presentation media (Best excluded from git history)
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Local environment variables
+.env
+.env.local

@@ -1,0 +1,60 @@
+
+\documentclass[sigconf]{acmart}
+
+\title{Agentic AI for Sepsis Diagnostic Reasoning}
+
+\author{Your Name}
+\affiliation{
+  \institution{Your Institution}
+  \city{Your City}
+  \country{Your Country}
+}
+
+\begin{document}
+
+\begin{abstract}
+Sepsis remains a major cause of morbidity and mortality worldwide, with early and accurate diagnosis being critical yet extremely challenging. This project explores an innovative agentic AI framework that combines structured (laboratory data) and unstructured (clinical notes) healthcare information to enhance diagnostic reasoning for sepsis detection. We implemented two distinct approaches: a LangChain-based sequential reasoning pipeline and an AutoGen-based multi-agent collaboration system, both levera...
+\end{abstract}
+
+\keywords{Sepsis Diagnosis, Agentic AI, LangChain, AutoGen, Multi-Modal Reasoning}
+
+\maketitle
+
+\section{Introduction}
+Sepsis is a life-threatening medical emergency characterized by the body’s overwhelming and dysregulated response to infection. Despite significant advancements in medical care, sepsis remains a leading cause of mortality, intensive care admissions, and healthcare costs globally. Early and accurate diagnosis is crucial to improving patient outcomes, but sepsis presents unique challenges: it manifests with highly variable symptoms, overlaps with many other conditions, and progresses rapidly if untreated. T...
+
+\section{Project Overview and Goal}
+The primary objective of this project was to design, implement, and evaluate an advanced AI-driven diagnostic system capable of integrating both structured and unstructured clinical data to enhance early sepsis detection. We developed two complementary pipelines: (1) LangChain Workflow for sequential prompt reasoning, and (2) AutoGen Workflow for multi-agent collaborative reasoning, leveraging real patient data from MIMIC-III and GPT-4.
+
+\section{LangChain Framework}
+The LangChain workflow simulates step-by-step diagnostic reasoning using sequential prompt chaining. Structured labs and unstructured notes are independently analyzed, followed by a synthesis phase. This promotes rapid diagnostic generation ideal for clinical triage.
+
+\section{AutoGen Framework}
+The AutoGen workflow models collaborative clinical decision-making with specialized agents for structured and unstructured data. These agents dialogue to reach a consensus diagnosis, improving reasoning depth and explainability through multi-round conversations.
+
+\section{Comparison of LangChain and AutoGen for Sepsis Diagnosis}
+Both frameworks achieved high diagnostic confidence but differed:
+\begin{itemize}
+    \item \textbf{Reasoning Style}: LangChain is sequential; AutoGen is collaborative.
+    \item \textbf{Speed}: LangChain is faster; AutoGen is deeper.
+    \item \textbf{Explainability}: AutoGen provides superior traceable dialogue.
+    \item \textbf{Ideal Use Cases}: LangChain for triage, AutoGen for complex cases.
+\end{itemize}
+
+\section{References}
+\bibliographystyle{ACM-Reference-Format}
+\begin{thebibliography}{00}
+\bibitem{shickel2019deepsofa}
+B. Shickel, T. J. Loftus, L. Adhikari, et al. 2019. DeepSOFA: A Continuous Acuity Score for Critically Ill Patients Using Clinically Interpretable Deep Learning. \emph{Scientific Reports}, 9(1), 1879. https://doi.org/10.1038/s41598-019-38491-0.
+
+\bibitem{huang2019clinicalbert}
+K. Huang, J. Altosaar, and R. Ranganath. 2019. ClinicalBERT: Modeling Clinical Notes and Predicting Hospital Readmission. \emph{arXiv preprint} arXiv:1904.05342.
+
+\bibitem{futoma2017sepsis}
+J. Futoma, S. Hariharan, K. Heller, et al. 2017. Learning to Detect Sepsis with a Multitask Gaussian Process RNN Classifier. In \emph{Proceedings of the 34th International Conference on Machine Learning (ICML)}.
+
+\bibitem{mimiciii}
+A. E. W. Johnson, T. J. Pollard, L. Shen, et al. 2016. MIMIC-III, a freely accessible critical care database. \emph{Scientific Data}, 3, 160035. https://doi.org/10.1038/sdata.2016.35.
+\end{thebibliography}
+
+\end{document}
